@@ -6,6 +6,20 @@ Challenge is to use a new language each year.
 
 ## Years
 
+### 2015: Haskell & Rust
+
+Gave up on Haskell after day 5
+
+Haskell answers are compiled using:
+```
+ghc answer.hs`
+```
+
+Rust answers are compiled & ran using:
+```
+cargo run input.txt
+```
+
 ### 2020: Rust
 All answer programs are compiled using
 ```
