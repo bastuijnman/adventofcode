@@ -12,5 +12,10 @@
   "devDependencies": {
     "@tsconfig/node24": "^24.0.3",
     "@types/node": "^24.10.1"
+  },
+  "dependencies": {
+    "canvas": "^3.2.0",
+    "open": "^11.0.0",
+    "pureimage": "^0.4.18"
   }
 }
