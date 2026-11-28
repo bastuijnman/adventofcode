@@ -12,7 +12,7 @@ Gave up on Haskell after day 5
 
 Haskell answers are compiled using:
 ```
-ghc answer.hs`
+ghc answer.hs
 ```
 
 Rust answers are compiled & ran using:
