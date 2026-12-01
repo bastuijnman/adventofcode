@@ -2,9 +2,7 @@
 
 function count_ids(array $arr): array {
     return array_reduce($arr, function (array $acc, int $value) {
-        if (!array_key_exists($value, $acc)) {
-            $acc[$value] = 0;
-        } 
+        $acc[$value] ??= 0;
         $acc[$value]++;
         return $acc;
     }, []);
