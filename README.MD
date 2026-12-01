@@ -48,3 +48,9 @@ All answer programs can be ran by running `cargo run input.txt` from the folder 
 
 ### 2024: Go
 TODO
+
+### 2025: Typescript
+TODO
+
+### 2026: PHP
+Back to my roots. All answers can be ran by `php answer.php input.txt`
