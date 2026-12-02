@@ -1,0 +1,18 @@
+{
+    "name": "bastuijnman/aoc-02-12",
+    "description": "Advent of code 2026 day 2",
+    "type": "project",
+    "require": {
+        "phpbench/phpbench": "^1.7"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Bas Tuijnman"
+        }
+    ]
+}
