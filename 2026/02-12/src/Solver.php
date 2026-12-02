@@ -8,7 +8,7 @@ class Solver {
     // when checking the distance. 
     protected const WAYPOINTS = ['r' => 0, 'o' => 1, 'y' => 2, 'g' => 3, 'b' => 4, 'v' => 5];
 
-    public function distance(string $origin, string $destination): int 
+    protected function distance(string $origin, string $destination): int 
     {
         $distance = self::WAYPOINTS[$destination] - self::WAYPOINTS[$origin];
         return $distance > 0 ? $distance : $distance + sizeof(self::WAYPOINTS);
@@ -40,12 +40,19 @@ class Solver {
         while (array_sum($remaining) > 0) {
 
             // Calculate distsances for each of the still available waypoints
-            $distances = array_map(fn ($destination) => $this->distance($prev, $destination), array_keys($remaining));
-            $distances = array_combine(array_keys($remaining), $distances);
+            $keys = array_keys($remaining);
+            $distances = array_map(fn ($destination) => $this->distance($prev, $destination), $keys);
+            $distances = array_combine($keys, $distances);
 
-            // Sort them by distance and grab first (largest distance)
-            arsort($distances);
-            $destination = array_key_first($distances);
+            // Grab the largest distance, this is faster than doing an in-place sort
+            $largest = 0;
+            $destination = '';
+            foreach ($distances as $key => $value) {
+                if ($value > $largest) {
+                    $largest = $value;
+                    $destination = $key;
+                }
+            }
 
             // Add distance and deduct from the remaining waypoints
             // set the previous so we can recalculate distance in the
