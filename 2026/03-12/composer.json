@@ -1,0 +1,16 @@
+{
+    "name": "bastuijnman/03-12",
+    "description": "AoC day 3 2026",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Bas Tuijnman"
+        }
+    ],
+    "require": {}
+}
